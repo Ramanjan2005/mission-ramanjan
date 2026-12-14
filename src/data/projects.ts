@@ -33,9 +33,9 @@ export const projectMissions: ProjectMission[] = [
     subtitle: 'Fake News Detection System',
     year: '2024–2025',
     hasRings: true,
-    orbitRadius: 4.5,
+    orbitRadius: 4.2,
     orbitSpeed: 0.34,
-    planetSize: 0.74,
+    planetSize: 0.72,
     description:
       'An NLP and machine-learning credibility analysis system evaluating news articles using text preprocessing, TF-IDF vectorization, and supervised classification.',
     problemStatement:
@@ -73,14 +73,68 @@ export const projectMissions: ProjectMission[] = [
     demoPlaceholder: true,
   },
   {
+    id: 'the-print-labs',
+    name: 'ThePrintLabs',
+    subtitle: 'Full-Stack Poster Store & AI Search Monorepo',
+    year: '2025–2026',
+    hasRings: false,
+    orbitRadius: 6.4,
+    orbitSpeed: 0.26,
+    planetSize: 0.68,
+    description:
+      'A Turborepo monorepo e-commerce platform combining a customer poster storefront, admin dashboard, Express REST API with SQLite & Cloudinary, and the Python-based Fabi AI search assistant.',
+    problemStatement:
+      'Running a modern poster storefront requires coordinated customer browsing, secure inventory/order administration, cloud media delivery, and smart product discovery.',
+    technologies: [
+      'React',
+      'Express.js',
+      'Node.js',
+      'SQLite',
+      'Tailwind CSS',
+      'Cloudinary',
+      'Python',
+      'Turborepo',
+    ],
+    keyFeatures: [
+      'Separate customer store and admin dashboard built with React, Vite, and Tailwind CSS',
+      'Express 5 REST API with JWT authentication, Zod validation, rate limiting, and SQLite persistence',
+      'Cloudinary poster image delivery paired with shared @printlabs/* workspace packages',
+      'Python Fabi poster-suggestion search service with automatic keyword-search fallback',
+    ],
+    telemetryScreens: [
+      {
+        title: 'Monorepo Architecture',
+        caption: 'Storefront + Admin + Shared Packages (Turborepo)',
+        metrics: [
+          { label: 'Apps', value: 'Store & Admin (React)' },
+          { label: 'API', value: 'Express 5 + SQLite' },
+          { label: 'Media', value: 'Cloudinary' },
+        ],
+      },
+      {
+        title: 'Fabi AI Search',
+        caption: 'Python poster recommendation service',
+        metrics: [
+          { label: 'Assistant', value: 'Fabi (Python)' },
+          { label: 'Validation', value: 'Zod + Helmet' },
+          { label: 'Repo', value: 'GitHub (Private)' },
+        ],
+      },
+    ],
+    githubUrl: 'https://github.com/saeedjamalhussains/printlabs_dev',
+    githubPlaceholder: false,
+    demoUrl: '#demo-placeholder-printlabs',
+    demoPlaceholder: true,
+  },
+  {
     id: 'online-job-portal',
     name: 'Online Job Portal',
     subtitle: 'Multi-Role Recruitment Platform',
     year: '2024',
     hasRings: false,
-    orbitRadius: 7.2,
-    orbitSpeed: 0.24,
-    planetSize: 0.64,
+    orbitRadius: 8.6,
+    orbitSpeed: 0.2,
+    planetSize: 0.62,
     description:
       'A responsive multi-role recruitment platform featuring candidate profiles, job search, application tracking workflows, and role-based access control.',
     problemStatement:
@@ -123,9 +177,9 @@ export const projectMissions: ProjectMission[] = [
     subtitle: 'AI Demand Forecasting & Anomaly Analytics',
     year: '2025',
     hasRings: true,
-    orbitRadius: 9.8,
-    orbitSpeed: 0.17,
-    planetSize: 0.7,
+    orbitRadius: 10.9,
+    orbitSpeed: 0.14,
+    planetSize: 0.66,
     description:
       'An AI-powered analytics dashboard for inventory demand forecasting and anomaly alerts designed to support data-driven business planning.',
     problemStatement:
@@ -181,18 +235,18 @@ export const solarCategoryPlanets: SolarCategoryPlanet[] = [
   {
     id: 'projects',
     name: 'Projects',
-    subtitle: 'TruthLens · Job Portal · Smart Dashboard',
+    subtitle: 'TruthLens · ThePrintLabs · Job Portal · Dashboard',
     ring: true,
     orbitRadius: 3.4,
     speed: 0.42,
     size: 0.62,
     targetSectionId: 'planetary-projects',
     summary:
-      'Full-stack and AI/ML applications spanning NLP fake-news detection, Spring Boot/React platforms, and demand forecasting.',
+      'Full-stack and AI/ML applications spanning NLP fake-news detection, a monorepo e-commerce poster store, Spring Boot/React platforms, and demand forecasting.',
     highlights: [
       'TruthLens — Fake News Detection (Python, NLP, Scikit-learn)',
-      'Online Job Portal (React, Spring Boot, MySQL, JWT)',
-      'Smart Business Dashboard (Python, Prophet, Streamlit)',
+      'ThePrintLabs — Poster Store Monorepo (React, Express, SQLite, Python)',
+      'Online Job Portal & Smart Business Dashboard',
     ],
   },
   {
@@ -247,15 +301,15 @@ export const solarCategoryPlanets: SolarCategoryPlanet[] = [
   {
     id: 'education',
     name: 'Education',
-    subtitle: 'KL University · AI & Data Science',
+    subtitle: 'KL University · CSE',
     orbitRadius: 10.9,
     speed: 0.13,
     size: 0.52,
     targetSectionId: 'crew-profile',
     summary:
-      'B.Tech in Artificial Intelligence and Data Science at KL University, Vijayawada.',
+      'B.Tech in Computer Science and Engineering at KL University, Vijayawada.',
     highlights: [
-      'B.Tech in Artificial Intelligence and Data Science',
+      'B.Tech in Computer Science and Engineering',
       'KL University, Vijayawada',
       'Peer learning & technical mentorship',
     ],

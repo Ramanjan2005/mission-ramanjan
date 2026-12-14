@@ -15,7 +15,7 @@ export const CrewProfileSection: React.FC = () => {
           sceneNumber="01"
           eyebrow="About"
           title="Ramanjan Veeri"
-          subtitle="Full-stack development, AI & Data Science education, and student community leadership."
+          subtitle="Full-stack development, Computer Science & Engineering, and student community leadership."
         />
 
         <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">

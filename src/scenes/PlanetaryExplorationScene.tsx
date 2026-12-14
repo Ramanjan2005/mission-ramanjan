@@ -318,7 +318,7 @@ export const PlanetaryExplorationScene: React.FC<
           </div>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
           {projectMissions.map((proj) => (
             <article
               key={proj.id}

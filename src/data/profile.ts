@@ -32,9 +32,9 @@ export interface CrewProfileData {
 export const crewProfile: CrewProfileData = {
   missionName: 'MISSION RAMANJAN',
   tagline: 'One Mission. Infinite Possibilities.',
-  crewId: 'B.Tech AI & DS',
+  crewId: 'B.Tech CSE',
   name: 'Ramanjan Veeri',
-  headline: 'Full Stack Developer · AI & Data Science · Student Leader',
+  headline: 'Full Stack Developer · CSE · Student Leader',
   identities: [
     'Full Stack Developer',
     'AI & ML Engineer',
@@ -42,13 +42,13 @@ export const crewProfile: CrewProfileData = {
     'Student Leader',
   ],
   education: {
-    degree: 'B.Tech in Artificial Intelligence and Data Science',
+    degree: 'B.Tech in Computer Science and Engineering',
     institution: 'KL University',
     location: 'Vijayawada, Andhra Pradesh, India',
     status: 'Undergraduate',
   },
   bio: [
-    "I'm Ramanjan Veeri, a B.Tech Artificial Intelligence and Data Science student at KL University, Vijayawada. I focus on building practical full-stack web applications and applied machine learning systems.",
+    "I'm Ramanjan Veeri, a B.Tech Computer Science and Engineering student at KL University, Vijayawada. I focus on building practical full-stack web applications and applied machine learning systems.",
     'Alongside engineering, I serve as Vice President of the KL-FOCUS CSE Student Body, coordinating technical clubs, campus hackathons, and flagship university events including Samyak and Surabhi.',
   ],
   interests: [

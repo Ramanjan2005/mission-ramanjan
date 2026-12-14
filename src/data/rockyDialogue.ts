@@ -18,15 +18,15 @@ export const rockyContextualMessages: Record<string, string> = {
   cockpit:
     'Hi, I’m Rocky. Ask me about Ramanjan’s projects, tech stack, KL-FOCUS leadership, or resume.',
   'crew-profile':
-    'Ramanjan Veeri is pursuing B.Tech in AI & Data Science at KL University and serves as Vice President of KL-FOCUS.',
+    'Ramanjan Veeri is pursuing B.Tech in Computer Science and Engineering (CSE) at KL University and serves as Vice President of KL-FOCUS.',
   systems:
     'Select any category card or technology badge to inspect how it’s used across projects.',
   'planetary-projects':
-    'Rotate the 3D solar system or click any planet—TruthLens, Online Job Portal, or Smart Business Dashboard—for full details.',
+    'Rotate the 3D solar system or click any planet—TruthLens, ThePrintLabs, Online Job Portal, or Smart Business Dashboard—for full details.',
   archives:
     'Highlights include 157+ Samyak events, 70+ Surabhi collaborations, and 3,000+ verified certification records.',
   contact:
-    'Ready to connect? Send a message, download the resume PDF, or reach out via email or LinkedIn.',
+    'Ready to connect? Send a message, download the resume PDF, or reach out via email, GitHub, or LinkedIn.',
 };
 
 export const rockyQuickPrompts: RockyPromptOption[] = [
@@ -34,7 +34,7 @@ export const rockyQuickPrompts: RockyPromptOption[] = [
     id: 'projects',
     label: 'Projects',
     reply:
-      'Three core projects: TruthLens (NLP fake-news detector), Online Job Portal (React + Spring Boot + MySQL), and Smart Business Dashboard (Prophet + Scikit-learn).',
+      'Four featured projects: TruthLens (NLP fake-news detector), ThePrintLabs (poster store & AI search monorepo), Online Job Portal (React + Spring Boot + MySQL), and Smart Business Dashboard (Prophet + Scikit-learn).',
     actionSection: 'planetary-projects',
     actionLabel: 'View Projects',
   },
@@ -58,7 +58,7 @@ export const rockyQuickPrompts: RockyPromptOption[] = [
     id: 'contact',
     label: 'Contact & Resume',
     reply:
-      'Email: 2300030789cseh2@gmail.com · LinkedIn: linkedin.com/in/ramanjanveeri · Resume PDF available in Contact.',
+      'Email: 2300030789cseh2@gmail.com · GitHub: github.com/Ramanjan2005 · LinkedIn: linkedin.com/in/ramanjanveeri · Resume PDF available in Contact.',
     actionSection: 'contact',
     actionLabel: 'Go to Contact',
   },
@@ -84,6 +84,19 @@ export function getRockyReply(rawQuery: string): RockyChatReply {
   ) {
     return {
       text: 'Fist my bump! Glad to help you explore Ramanjan’s work.',
+    };
+  }
+
+  if (
+    q.includes('print') ||
+    q.includes('poster') ||
+    q.includes('fabi') ||
+    q.includes('monorepo')
+  ) {
+    return {
+      text: 'ThePrintLabs is a full-stack Turborepo poster e-commerce platform with a React storefront, admin dashboard, Express + SQLite + Cloudinary API, and the Python Fabi search assistant.',
+      actionSection: 'planetary-projects',
+      actionLabel: 'Inspect ThePrintLabs',
     };
   }
 
@@ -127,7 +140,7 @@ export function getRockyReply(rawQuery: string): RockyChatReply {
     q.includes('work')
   ) {
     return {
-      text: 'Featured projects: TruthLens (NLP fake-news detector), Online Job Portal (React + Spring Boot + MySQL), and Smart Business Dashboard (Prophet + Scikit-learn).',
+      text: 'Featured projects: TruthLens, ThePrintLabs (poster store & AI search monorepo), Online Job Portal, and Smart Business Dashboard.',
       actionSection: 'planetary-projects',
       actionLabel: 'View Projects',
     };
@@ -176,10 +189,11 @@ export function getRockyReply(rawQuery: string): RockyChatReply {
     q.includes('degree') ||
     q.includes('who') ||
     q.includes('about') ||
-    q.includes('ramanjan')
+    q.includes('ramanjan') ||
+    q.includes('cse')
   ) {
     return {
-      text: 'Ramanjan Veeri is pursuing B.Tech in Artificial Intelligence and Data Science at KL University, Vijayawada.',
+      text: 'Ramanjan Veeri is pursuing B.Tech in Computer Science and Engineering (CSE) at KL University, Vijayawada.',
       actionSection: 'crew-profile',
       actionLabel: 'View About',
     };
@@ -195,13 +209,13 @@ export function getRockyReply(rawQuery: string): RockyChatReply {
     q.includes('cv')
   ) {
     return {
-      text: 'Email: 2300030789cseh2@gmail.com · LinkedIn: linkedin.com/in/ramanjanveeri · Resume PDF is available in Contact.',
+      text: 'Email: 2300030789cseh2@gmail.com · GitHub: github.com/Ramanjan2005 · LinkedIn: linkedin.com/in/ramanjanveeri · Resume PDF is available in Contact.',
       actionSection: 'contact',
       actionLabel: 'Go to Contact',
     };
   }
 
   return {
-    text: 'Try asking about Ramanjan’s projects (TruthLens, Job Portal, Smart Dashboard), skills (Java, Python, React, AI/ML, AWS), KL-FOCUS leadership, or contact details.',
+    text: 'Try asking about Ramanjan’s projects (TruthLens, ThePrintLabs, Job Portal, Smart Dashboard), skills (Java, Python, React, AI/ML, AWS), KL-FOCUS leadership, or contact details.',
   };
 }
